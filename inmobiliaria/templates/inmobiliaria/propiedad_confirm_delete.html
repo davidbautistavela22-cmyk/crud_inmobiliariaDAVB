@@ -1,0 +1,21 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eliminar Propiedad - DAVB</title>
+    <link rel="stylesheet" href="{% static 'css/estilos_davb.css' %}">
+</head>
+<body>
+    <div class="container">
+        <h1>Eliminar Propiedad - DAVB</h1>
+        <p>¿Estás seguro de querer eliminar la propiedad <strong>"{{ propiedad.nombre }}"</strong> ({{ propiedad.tipo }})?</p>
+        <form method="POST">
+            {% csrf_token %}
+            <button type="submit">Confirmar</button>
+            <a class="btn" href="{% url 'propiedad_list' %}">Cancelar</a>
+        </form>
+    </div>
+</body>
+</html>

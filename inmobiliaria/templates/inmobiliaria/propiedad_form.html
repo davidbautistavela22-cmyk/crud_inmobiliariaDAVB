@@ -1,0 +1,22 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% if form.instance.pk %}Editar Propiedad{% else %}Registrar Propiedad{% endif %} - DAVB</title>
+    <link rel="stylesheet" href="{% static 'css/estilos_davb.css' %}">
+</head>
+<body>
+    <div class="container">
+        <h1>{% if form.instance.pk %}Editar Propiedad - DAVB{% else %}Registrar Propiedad - DAVB{% endif %}</h1>
+        <form method="post">
+            {% csrf_token %}
+            {{ form.as_p }}
+            <button type="submit">Guardar</button>
+        </form>
+        <br>
+        <a href="{% url 'propiedad_list' %}">Ver lista de propiedades</a>
+    </div>
+</body>
+</html>

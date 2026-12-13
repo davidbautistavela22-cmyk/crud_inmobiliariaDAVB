@@ -1,0 +1,189 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>INMOBILIARIA DAVB: DAVID ADRIAN VELA BAUTISTA</title>
+        <link rel="stylesheet" href="{% static 'css/estilos.css' %}">
+        <link href="{% static 'css/boxicons.min.css' %}" rel="stylesheet">
+        <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+        <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+        <link
+            rel="stylesheet"
+            href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+        />
+        <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    </head>
+    <body>
+        <header>
+            <div class="header-content">
+                <h1>DAVB</h1>
+                <p>INMOBILIARIA DAVID ADRIAN VELA BAUTISTA</p>
+            </div>
+
+            <a href="{% url 'index' %}" class="logo">
+                <img src="{% static 'img/img1.jpg' %}" alt="Logotipo Inmobiliaria DAVB">
+            </a>
+            <div class="menu">
+                <a href="#Inicio">Inicio</a>
+                <a href="#Propiedades">Propiedades</a>
+                <a href="#Destacados">Destacados</a>
+                <a href="#Contacto" class="contacto">Contacto</a>
+                <a href="{% url 'propiedad_list' %}">Sistema</a>
+            </div>
+
+            <div class="menu2">
+                <a href="#" aria-label="Instagram"><i class="bx bxl-instagram-alt"></i></a>
+                <a href="#" aria-label="WhatsApp"><i class="bx bxl-whatsapp"></i></a>
+                <div class="bx bx-menu" id="menu-icon"></div>
+            </div>
+        </header>
+
+        <section class="hero" id="Inicio">
+            <div class="hero-text">
+                <h1 id="typed">ENCUENTRA TU PROPIEDAD IDEAL</h1>
+                <p>DESCUBRE CASAS, DEPARTAMENTOS Y TERRENOS CON <br>DAVID ADRIAN VELA BAUTISTA</p>
+                <a href="#Contacto" class="btn">AGENDA TU CITA</a>
+            </div>
+        </section>
+
+        <section class="columnas" id="Propiedades">
+            <div data-aos="zoom-in-down" class="col-content">
+                <div class="row">
+                    <div class="row-img">
+                        <img src="{% static 'img/img2.jpg' %}" alt="Casas Residenciales">
+                    </div>
+                    <h4>CASAS</h4>
+                </div>
+
+                <div class="row">
+                    <div class="row-img">
+                        <img src="{% static 'img/img3.jpg' %}" alt="Departamentos Modernos">
+                    </div>
+                    <h4>DEPARTAMENTOS</h4>
+                </div>
+
+                <div class="row">
+                    <div class="row-img">
+                        <img src="{% static 'img/img4.jpg' %}" alt="Terrenos y Locales">
+                    </div>
+                    <h4>TERRENOS</h4>
+                </div>
+            </div>
+        </section>
+
+        <section class="ofertas-davb">
+            <div class="ofertas-img-davb">
+                <img src="{% static 'img/img5.jpg' %}" alt="Propiedad Destacada DAVB">
+            </div>
+            <div class="ofertas-text-davb">
+                <h5>Inmobiliaria DAVB</h5>
+                <h2>Invierte en tu hogar</h2>
+                <p>Encuentra las mejores propiedades del momento y asegura tu patrimonio con asesoría personalizada de David Adrian Vela Bautista.</p>
+                <a href="#Contacto" class="btn">Explorar ahora</a>
+            </div>
+        </section>
+
+        <section id="Destacados">
+            <div class="swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <article class="categoria-card">
+                            <img class="cat-juegos" src="{% static 'img/img6.jpg' %}" alt="Residencias Modernas">
+                            <div class="categoria-de-juegos">
+                                <h3>Residencias Modernas</h3>
+                                <p>Explora nuestra amplia selección de casas residenciales en las mejores zonas.
+                                    <br>Desde diseños contemporáneos hasta amplios espacios familiares listos para habitar.</p>
+                                <a href="#Contacto" class="btn">Ver más</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <article class="categoria-card">
+                            <img class="cat-juegos" src="{% static 'img/img7.jpg' %}" alt="Departamentos Ejecutivos">
+                            <div class="categoria-de-juegos">
+                                <h3>Departamentos</h3>
+                                <p>Comodidad, seguridad y ubicación estratégica cerca de servicios y vías principales.
+                                    <br>Opciones ideales tanto para vivir como para invertir en renta.</p>
+                                <a href="#Contacto" class="btn">Ver más</a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <article class="categoria-card">
+                            <img class="cat-juegos" src="{% static 'img/img1.jpg' %}" alt="Terrenos de Inversión">
+                            <div class="categoria-de-juegos">
+                                <h3>Terrenos y Lotes</h3>
+                                <p>Entérate antes que nadie de los terrenos disponibles en zonas de alta plusvalía.
+                                    <br>Todo el respaldo legal y asesoría directa de Inmobiliaria DAVB.</p>
+                                <a href="#Contacto" class="btn">Ver más</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <div class="swiper-pagination"></div>
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-button-next"></div>
+                <div class="swiper-scrollbar"></div>
+            </div>
+        </section>
+
+        <section class="contacto-seccion" id="Contacto">
+            <div data-aos="fade-up" class="contacto-content">
+                <div class="contacto-info">
+                    <h5>¿Hablamos?</h5>
+                    <h2>Contáctanos</h2>
+                    <p>¿Buscas comprar, vender o rentar una propiedad? Escríbenos y recibe atención directa de David Adrian Vela Bautista.</p>
+                    <div class="contacto-redes">
+                        <a href="#" aria-label="Instagram"><i class="bx bxl-instagram-alt"></i> Instagram</a>
+                        <a href="#" aria-label="WhatsApp"><i class="bx bxl-whatsapp"></i> WhatsApp</a>
+                    </div>
+                </div>
+
+                <form id="form-contacto-davb" class="contacto-form" novalidate>
+                    <label for="c-nombre">Nombre</label>
+                    <input type="text" id="c-nombre" name="nombre" placeholder="Tu nombre" required>
+
+                    <label for="c-correo">Correo electrónico</label>
+                    <input type="email" id="c-correo" name="correo" placeholder="tucorreo@ejemplo.com" required>
+
+                    <label for="c-asunto">Asunto</label>
+                    <select id="c-asunto" name="asunto" required>
+                        <option value="">Selecciona un asunto</option>
+                        <option>Compra de casa</option>
+                        <option>Renta de departamento</option>
+                        <option>Compra de terreno</option>
+                        <option>Otro</option>
+                    </select>
+
+                    <label for="c-mensaje">Mensaje</label>
+                    <textarea id="c-mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje..." required></textarea>
+
+                    <button type="submit" class="btn">Enviar mensaje</button>
+                    <p id="contacto-estado" class="contacto-estado" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+
+        <div id="modal-davb" class="modal-davb" aria-hidden="true">
+            <div class="modal-davb-contenido">
+                <button type="button" id="modal-davb-cerrar" class="modal-davb-cerrar" aria-label="Cerrar">&times;</button>
+                <h3 id="modal-davb-titulo">INMOBILIARIA DAVB</h3>
+                <p id="modal-davb-texto">Solicitas información sobre una propiedad.</p>
+                <button type="button" id="modal-davb-aceptar" class="btn modal-davb-btn">Continuar al formulario</button>
+            </div>
+        </div>
+
+        <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+        <script src="{% static 'js/script.js' %}"></script>
+        <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+        <script>
+            AOS.init();
+        </script>
+    </body>
+</html>

@@ -1,0 +1,27 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar Sesión - Inmobiliaria DAVB</title>
+    <link rel="stylesheet" href="{% static 'css/estilos_davb.css' %}">
+</head>
+<body>
+    <div class="container">
+        <h2>Iniciar sesión - DAVB</h2>
+        <form method="post">
+            {% csrf_token %}
+            {{ form.as_p }}
+            {% if next %}
+                <input type="hidden" name="next" value="{{ next }}">
+            {% endif %}
+            <button type="submit">Iniciar sesión</button>
+        </form>
+        <br>
+        <p>¿No tienes cuenta? <a href="{% url 'register' %}">Regístrate aquí</a></p>
+        <a href="{% url 'index' %}">Volver al inicio</a> |
+        <a href="{% url 'propiedad_list' %}">Ver propiedades</a>
+    </div>
+</body>
+</html>
